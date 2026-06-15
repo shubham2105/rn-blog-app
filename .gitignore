@@ -1,0 +1,57 @@
+# =========================
+# Dependencies
+# =========================
+**/node_modules/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+*.env
+**/.env
+**/*.env
+
+# =========================
+# React Native - iOS
+# =========================
+mobile/ios/Pods/
+mobile/ios/build/
+
+# Bundler
+mobile/vendor/
+mobile/.bundle/
+
+# =========================
+# React Native - Android
+# =========================
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+
+# =========================
+# Metro / React Native
+# =========================
+.metro-health-check*
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
